@@ -1,0 +1,6 @@
+{
+  "name": "BEAT MAKER",
+  "description": "Brauzer ichida musiqa yaratish, ritm tuzish, tovushlarni aralashtirish va WAV formatida eksport qilish imkonini beruvchi professional audio studiya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
